@@ -21,7 +21,7 @@
 
 | 缩写 | 描述 | 类型 | Stars | Paper | 链接 |
 |------|------|------|:------------:|-------|------|
-| autoresearch | Andrej Karpathy的自主ML研究代理，让AI在单GPU上自动运行实验并改进模型 | agent | <!--stars:karpathy/autoresearch-->⭐ 102.9k<!--/stars--> | - | [GitHub](https://github.com/karpathy/autoresearch) |
+| autoresearch | Andrej Karpathy的自主ML研究代理，让AI在单GPU上自动运行实验并改进模型 | agent | <!--stars:karpathy/autoresearch-->⭐ 103k<!--/stars--> | - | [GitHub](https://github.com/karpathy/autoresearch) |
 | AI-Scientist | 首个端到端自动化科学发现系统，自动生成研究想法、实验、论文和同行评审 | agent | <!--stars:SakanaAI/AI-Scientist-->⭐ 15.2k<!--/stars--> | [Nature 2024](https://modelscope.cn/papers/2408.06292/) | [GitHub](https://github.com/SakanaAI/AI-Scientist) |
 | AutoResearchClaw | 全自主、自进化的23阶段研究流水线，从想法到论文一键生成 | agent | <!--stars:aiming-lab/AutoResearchClaw-->⭐ 15.1k<!--/stars--> | [arXiv 2025](https://modelscope.cn/papers/2605.22662/) | [GitHub](https://github.com/aiming-lab/AutoResearchClaw) / [Demo](https://openclaw.ai) |
 | AgentLab | 端到端自主研究工作流，多Agent协作（PhD/Postdoc/ML Engineer/Professor）协助人类研究者 | agent | <!--stars:SamuelSchmidgall/AgentLaboratory-->⭐ 6k<!--/stars--> | [arXiv 2025](https://modelscope.cn/papers/2501.04227/) | [GitHub](https://github.com/SamuelSchmidgall/AgentLaboratory) / [Demo](https://agentlaboratory.github.io) |
@@ -51,7 +51,7 @@
 
 | 缩写 | 描述 | 类型 | Stars | Paper | 链接 |
 |------|------|------|:------------:|-------|------|
-| PaperBanana | 多Agent学术插图自动化生成框架，从文本描述生成出版级图表和统计图 | agent | <!--stars:dwzhu-pku/PaperBanana-->⭐ 8.1k<!--/stars--> | [arXiv 2025](https://modelscope.cn/papers/2601.23265/) | [GitHub](https://github.com/dwzhu-pku/PaperBanana) / [Demo](https://dwzhu-pku.github.io/PaperBanana/) |
+| PaperBanana | 多Agent学术插图自动化生成框架，从文本描述生成出版级图表和统计图 | agent | <!--stars:dwzhu-pku/PaperBanana-->⭐ 8.2k<!--/stars--> | [arXiv 2025](https://modelscope.cn/papers/2601.23265/) | [GitHub](https://github.com/dwzhu-pku/PaperBanana) / [Demo](https://dwzhu-pku.github.io/PaperBanana/) |
 
 ---
 
